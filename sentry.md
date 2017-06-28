@@ -1,6 +1,8 @@
+* docker에 권한을 추가하면 sudo는 필요 없다.
+
 ```
 git clone https://github.com/getsentry/onpremise.git
-cd opremise
+cd onpremise
 sudo make build
 ```
 
