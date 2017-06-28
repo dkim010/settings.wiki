@@ -4,7 +4,7 @@
 ```
 git clone https://github.com/getsentry/onpremise.git
 cd onpremise
-sudo make build
+make build
 ```
 
 ```
@@ -14,13 +14,13 @@ docker run --detach --name sentry-smtp tianon/exim4
 ```
 
 ```
-sudo docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
+docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
     --link sentry-smtp:smtp --env SENTRY_SECRET_KEY=secret \
     --name sentry-web --publish 11900:11900 sentry-onpremise run web
-sudo docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
+docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
     --link sentry-smtp:smtp --env SENTRY_SECRET_KEY=secret \
     --name sentry-worker sentry-onpremise run worker
-sudo docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
+docker run --detach --link sentry-redis:redis --link sentry-postgres:postgres \
     --link sentry-smtp:smtp --env SENTRY_SECRET_KEY=secret \
     --name sentry-cron sentry-onpremise run cron
 ```
