@@ -1,4 +1,5 @@
 * docker에 권한을 추가하면 sudo는 필요 없다.
+* /var/lib/docker를 미리 다른 디스크로 마운트해놓자.
 
 ```
 git clone https://github.com/getsentry/onpremise.git
