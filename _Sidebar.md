@@ -3,4 +3,5 @@
 * [[h5ai]]
 * [[latex]]
 * [[pyenv]]
+* [[Jupyter]]
 * [[sentry]]
