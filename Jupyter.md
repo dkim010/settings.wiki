@@ -1,6 +1,10 @@
+* [scripts/jupyter_pip_install.sh](https://github.com/dkim010/settings/blob/master/scripts/jupyter_pip_install.sh)
+* Installation
+  * `pip install jupyter`
 * Configurations
   * `$ jupyter notebook --generate-config`
     * `~/.jupyter/jupyter_notebook_config.py`
+      * `python -c "from notebook.auth import passwd; print(passwd())"`
 ```python
 c.Notebook.ip = '*'
 c.NotebookApp.notebook_dir = '...'
