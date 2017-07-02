@@ -6,5 +6,6 @@
   * [[latex]]
   * [[pyenv]]
     * Simple python version management tools
+  * [[Jupyter]]
   * [[sentry]]
     * Real-time error tracking tools
