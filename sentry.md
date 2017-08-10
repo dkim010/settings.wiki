@@ -57,6 +57,6 @@ docker run \
     --link sentry-postgres:postgres \
     --env SENTRY_SECRET_KEY=secret \
     --name sentry-web \
-    --publish 9000:9000 \
+    --publish [원하는포트]:9000 \
     sentry-onpremise run web
 ```
