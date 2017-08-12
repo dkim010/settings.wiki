@@ -60,3 +60,7 @@ docker run \
     --publish [원하는포트]:9000 \
     sentry-onpremise run web
 ```
+
+```
+docker run --rm --link sentry-redis:redis --link sentry-postgres:postgres --env SENTRY_SECRET_KEY=secret sentry-onpremise upgrade
+```
