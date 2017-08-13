@@ -30,6 +30,30 @@ docker run \
   sentry-onpremise upgrade
 ```
 
+* Config
+```diff
+diff --git a/config.yml b/config.yml
+index 8a08445..7b037e1 100644
+--- a/config.yml
++++ b/config.yml
+@@ -1,3 +1,7 @@
++system.admin-email: 'your@email.com'
++system.secret-key: 'yourpassword'
++system.url-prefix: 'http://your.domain.com[:portnumber]'
++
+ # While a lot of configuration in Sentry can be changed via the UI, for all
+ # new-style config (as of 8.0) you can also declare values here in this file
+ # to enforce defaults or to ensure they cannot be changed via the UI. For more
+@@ -15,6 +19,7 @@
+ # mail.use-tls: false
+ # The email address to send on behalf of
+ # mail.from: 'root@localhost'
++mail.from: 'sentry-name@custom-email.com'
+
+ # If you'd like to configure email replies, enable this.
+ # mail.enable-replies: false
+```
+
 * Services
 ```sh
 docker run \
@@ -59,8 +83,4 @@ docker run \
     --name sentry-web \
     --publish [원하는포트]:9000 \
     sentry-onpremise run web
-```
-
-```
-docker run --rm --link sentry-redis:redis --link sentry-postgres:postgres --env SENTRY_SECRET_KEY=secret sentry-onpremise upgrade
 ```
