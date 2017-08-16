@@ -84,3 +84,8 @@ docker run \
     --publish [원하는포트]:9000 \
     sentry-onpremise run web
 ```
+
+* admin 계정이 정상적으로 만들어지지 않는 문제가 있다.
+  * docker에서 sentry를 직접 호출하여 admin(superuser 계정을 만들자)
+    * `docker exec -it sentry-web /bin/bash`
+    * `sentry createuser --email youremail@addr --password yourpasswd --superuser`
