@@ -6,7 +6,7 @@
     * `~/.jupyter/jupyter_notebook_config.py`
       * `python -c "from notebook.auth import passwd; print(passwd())"`
 ```python
-c.Notebook.ip = '*'
+c.NotebookApp.ip = '*'
 c.NotebookApp.notebook_dir = '...'
 c.NotebookApp.open_browser = False
 c.NotebookApp.password = 'sha1:...'
